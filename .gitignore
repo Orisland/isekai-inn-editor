@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+build/
+*.exe
+存档工具-错误日志.txt
