@@ -1,6 +1,6 @@
 # 异世界旅馆编辑器
 
-Isekai Inn Editor。在 Windows 上修改本机存档的工具。发行版只有一个程序：[isekai-inn-editor.exe](https://github.com/Orisland/isekai-inn-editor/releases/tag/v1.0.0)。
+Isekai Inn Editor。在 Windows 上修改本机存档的工具。发行版只有一个程序：[isekai-inn-editor.exe](https://github.com/Orisland/isekai-inn-editor/releases/tag/v1.1.0)。
 
 ## 初衷
 
@@ -17,7 +17,7 @@ Isekai Inn Editor。在 Windows 上修改本机存档的工具。发行版只有
 
 ## 下载
 
-到 [v1.0.0](https://github.com/Orisland/isekai-inn-editor/releases/tag/v1.0.0) 下载 `isekai-inn-editor.exe`，双击即可。不需要安装 Python，也不使用配置文件。打开后窗口标题是「存档工具」。
+到 [v1.1.0](https://github.com/Orisland/isekai-inn-editor/releases/tag/v1.1.0) 下载 `isekai-inn-editor.exe`，双击即可。不需要安装 Python，也不使用配置文件。打开后窗口标题是「存档工具」。
 
 ## 截图
 
@@ -69,7 +69,7 @@ Isekai Inn Editor。在 Windows 上修改本机存档的工具。发行版只有
 
 - 主角：体力、力量、攻击、移速、饱食、水分、金钱、玩乐点、打工和训练次数、存档备注。
 - 美雪、灯里：身体与状态、好感、服装、技能，以及只有两种状态的项。
-- 关系：NPC 权重，以及角色所在地。
+- 关系：克拉克、德贾尔、王子卢卡斯的权重和所在地。NPC3 还没对上名字，界面仍写 NPC3。美雪和灯里页上的对应好感也用这些名字。
 - 护符：小游戏里正在生效的数值。
 - 物品：背包每一格的编号、数量、是否启用。空编号配空数量就是空格子。
 

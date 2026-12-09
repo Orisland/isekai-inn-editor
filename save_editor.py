@@ -185,7 +185,7 @@ class SaveEditorApp:
     def _build_page(self, title: str, specs: tuple[FieldSpec, ...]) -> None:
         page = self._add_scroll_page(title)
         for row, spec in enumerate(specs):
-            ttk.Label(page, text=spec.label, width=16).grid(row=row, column=0, sticky="w", pady=3)
+            ttk.Label(page, text=spec.label, width=22).grid(row=row, column=0, sticky="w", pady=3)
             variable, widget = self._make_input(page, spec)
             widget.grid(row=row, column=1, sticky="w", pady=3)
             variable.trace_add("write", self._mark_dirty)
