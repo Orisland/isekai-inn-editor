@@ -12,6 +12,10 @@ Isekai Inn Editor。在 Windows 上修改本机存档的工具。发行版只有
 
 请先支持作者，再使用本工具。改存档不能代替购买。
 
+这部作品在 DLsite 上是 R18。说明里只放官方 100×100 缩略图，不放包装大图，图片文件也不放进仓库。点击缩略图会打开作品页，不会打开大图。
+
+<a href="https://www.dlsite.com/aix-touch/work/=/product_id/RJ01622268.html"><img src="https://img.dlsite.jp/modpub/images2/work/doujin/RJ01623000/RJ01622268_img_sam.jpg" width="100" height="100" alt="RJ01622268 的 DLsite 缩略图"></a>
+
 - 作品页面：<https://www.dlsite.com/aix-touch/work/=/product_id/RJ01622268.html>
 - product_id：`RJ01622268`
 
