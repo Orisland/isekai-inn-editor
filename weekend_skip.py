@@ -22,8 +22,7 @@ APPDATA 不存在时，改用 %USERPROFILE%\\AppData\\Roaming\\IsekaiNTRInn\\sav
 脚本要写的时间、位置、scheduled_events、reply_info 都还在。
 phase2_random_slot_key 已从新存档消失，因此只在旧档残留该字段时才更新。
 
---latest 只处理目录里编号最大的 saveN.json。配套的「最新存档跳转.bat」会留住窗口，
-每次回车都重新识别一次再转换。
+--latest 只处理目录里编号最大的 saveN.json。每次运行都会重新扫描目录。
 """
 
 from __future__ import annotations
